@@ -1,1 +1,1 @@
-![Class diagram of Movie Recommender System](https://github.com/marekninja/pa165-tyrkys-tiger/tree/milestone1/wiki/class_diagram.png)
+![Class diagram of Movie Recommender System](https://github.com/marekninja/pa165-tyrkys-tiger/blob/milestone1/wiki/class_diagram.png)
